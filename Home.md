@@ -34,13 +34,15 @@ The goal of this lab is to program a fan to remain off for 10 seconds, ramp up f
 - DMM multimeter
 - Power supply
 - Arduino
+-Potentiometer
 
 # Test Procedures
-1. First we tested different locations on each circuit and measured the voltage running across them. 
-1. Upload the code onto the board and keep the cable connected. For this step, the board and robot need to be on but the wheels do not need to be moving so a separate code with just the serial print for both the light sensors is optional.
-2. Open the Serial Monitor located on the upper right-hand side of the Arduino program. In this window, both the right and left sensors should be spitting out numbers simultaneously.
-3. Move the right and left sensors over both the tile and the tape and compare the minimum and maximum values for each.
-4. Determine the cutoff between each surface. This value will be used in the code in order to tell the robot when to turn, stop and readjust. Note the cutoff voltage could differ between each light sensor which can easily be accommodated in the code.
+1. First we tested different locations on the first circuit and measured the voltage running across the different locations with the switch turned on and off. 
+2. We then build the 2nd circuit and again tested the voltage running through at different locations with the switch turned on and off. 
+3. For the 3rd circuit, we used a potentiometer to adjust our LED to 4 different settings and measure the voltages across different locations for each of those 4 settings.
+4. We built circuit 4 and measured the voltage across the transistors and resistors. 
+5. We added a fan into the circuit and used a potentiometer to measure the voltage at 4 different settings across the different transistors and resistors.
+6. We created a code using a counter in order to have the fan perform all of the tasks. We then uploaded the code onto the board and keep the cable connected to the fan.
 
 # Test Results
 The results of this experiment depended on whether or not the robot ran two times successfully on the provided tape track.
