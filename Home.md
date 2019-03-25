@@ -11,14 +11,19 @@ The goal of this lab is to program a fan to remain off for 10 seconds, ramp up f
 
 # Assembly Procedures
 1. Build circuit 1
+
 ![Picture1](https://user-images.githubusercontent.com/46691724/54951021-06e5a200-4f19-11e9-903c-07592b8639ef.png)
 2. Build circuit 2
+
 ![pic2](https://user-images.githubusercontent.com/46691724/54951069-21b81680-4f19-11e9-9423-c8019d0ff61e.png)
 3. Build circuit 3
+
 ![pic3](https://user-images.githubusercontent.com/46691724/54951094-309ec900-4f19-11e9-9386-4c9a804326ea.png)
 4. Build circuit 4
+
 ![pic4](https://user-images.githubusercontent.com/46691724/54951113-3bf1f480-4f19-11e9-8be0-78b2e772a828.png)
 5. Build circuit 5
+
 ![pic5](https://user-images.githubusercontent.com/46691724/54951137-47ddb680-4f19-11e9-8424-324b750f88eb.png)
 
 # Test Equipment
