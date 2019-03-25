@@ -26,7 +26,8 @@ The goal of this lab is to program a fan to remain off for 10 seconds, ramp up f
 ![pic5](https://user-images.githubusercontent.com/46691724/54951137-47ddb680-4f19-11e9-8424-324b750f88eb.png)
 
 # Test Equipment
-- Arduino Serial Monitor
+- DMM multimeter
+- 
 
 # Test Procedures
 In order for the program to recognize the difference in the two surfaces (tape and tile), the serial.print command, found above in the code, was used to see the output voltages of the light sensors in Arduino. 
