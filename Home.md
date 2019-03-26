@@ -70,4 +70,4 @@ Circuit 5-
 <img width="477" alt="lab8-6" src="https://user-images.githubusercontent.com/46691734/54969947-a8d7af80-4f56-11e9-89fd-8b000cb20146.PNG">
 
 # Discussion
-With quite a few road blocks hit, we were unable to successfully run a full time around the track without difficulties. Though our code appeared that it should run smoothly, each time there was a problem with one of the steps. Even after editing the code countless times, changing our voltage ranges, and ensuring every piece of our equipment was working properly, we were unsuccessful. We stayed for the entirety of the lab and even with the assistance of several others including our TA, our robot could not complete the task.
+After hitting a couple of roadblocks, such as incorrect wiring and our code not being correct, we were successfully able to get the fan to complete all of the tasks. The current between the button from circuit 1 to circuit 2 decreased. With the switch on, the current in circuit 1 was .006 mA whereas the current in circuit 2 was .003 mA.
