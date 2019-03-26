@@ -45,15 +45,27 @@ The goal of this lab is to program a fan to remain off for 10 seconds, ramp up f
 6. We created a code using a counter in order to have the fan perform all of the tasks. We then uploaded the code onto the board and keep the cable connected to the fan.
 
 # Test Results
-<img width="175" alt="lab8-1" src="https://user-images.githubusercontent.com/46691734/54969813-1b945b00-4f56-11e9-82d5-4aa1cac861f2.PNG">
+Actual Resistor Values
+
+<img width="175" alt="lab8-1" src="https://user-images.githubusercontent.com/46691734/54969813-1b945b00-4f56-11e9-82d5-4aa1cac861f2.PNG">⋅⋅
+
+CIrcuit 1-
 
 <img width="478" alt="lab8-2" src="https://user-images.githubusercontent.com/46691734/54969853-3f57a100-4f56-11e9-9766-e0b6b066c5a0.PNG">
 
+Circuit 2-
+
 <img width="481" alt="lab8-3" src="https://user-images.githubusercontent.com/46691734/54969877-5e563300-4f56-11e9-83c2-7b3c2b851806.PNG">
+
+Circuit 3-
 
 <img width="476" alt="lab8-4" src="https://user-images.githubusercontent.com/46691734/54969897-75952080-4f56-11e9-861b-e589c093835b.PNG">
 
+Circuit 4-
+
 <img width="478" alt="lab8-5" src="https://user-images.githubusercontent.com/46691734/54969921-8c3b7780-4f56-11e9-89fe-dc94b2f38822.PNG">
+
+Circuit 5-
 
 <img width="477" alt="lab8-6" src="https://user-images.githubusercontent.com/46691734/54969947-a8d7af80-4f56-11e9-89fd-8b000cb20146.PNG">
 
