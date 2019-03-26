@@ -70,4 +70,6 @@ Circuit 5-
 <img width="477" alt="lab8-6" src="https://user-images.githubusercontent.com/46691734/54969947-a8d7af80-4f56-11e9-89fd-8b000cb20146.PNG">
 
 # Discussion
-After hitting a couple of roadblocks, such as incorrect wiring and our code not being correct, we were successfully able to get the fan to complete all of the tasks. The current between the button from circuit 1 to circuit 2 decreased. With the switch on, the current in circuit 1 was .006 mA whereas the current in circuit 2 was .003 mA.
+After hitting a couple of roadblocks, such as incorrect wiring and our code not being correct, we were successfully able to get the fan to complete all of the tasks. The current between the button from circuit 1 to circuit 2 decreased. 
+
+Discussion questions: With the switch on, the current in circuit 1 was .006 mA whereas the current in circuit 2 was .003 mA. When the LED switch is on, the voltage drop across Q1 is .016V, which is way lower than 1.2V as desired. For circuit 4, the voltage drop across Q1 was .077V with the switch on which is considerably higher than in circuit 2. 
